@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Beat Runner: Midnight Loop</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="startScreen" class="screen">
+    <div class="menuCard">
+      <p class="eyebrow">Audio-Reactive Arcade</p>
+
+      <h1>Beat Runner</h1>
+      <h2>Midnight Loop</h2>
+
+      <p class="menuDescription">
+        Collect notes on beat, dodge obstacles, and survive.
+      </p>
+
+      <div class="settingsPanel">
+        <div class="settingRow">
+          <label for="volumeSlider">
+            Volume <span id="volumeValue">35%</span>
+          </label>
+
+          <input
+            id="volumeSlider"
+            type="range"
+            min="0"
+            max="100"
+            value="35"
+          />
+        </div>
+
+        <div class="settingRow">
+          <label for="smoothSlider">
+            Smoothness <span id="smoothValue">12%</span>
+          </label>
+
+          <input
+            id="smoothSlider"
+            type="range"
+            min="2"
+            max="25"
+            value="12"
+          />
+        </div>
+      </div>
+
+      <button id="startBtn">Start Run</button>
+    </div>
+  </div>
+
+  <div id="endScreen" class="screen hidden">
+    <div class="menuCard">
+      <p class="eyebrow">Run Finished</p>
+
+      <h1>Results</h1>
+
+      <div class="resultsBox">
+        <p>Final Score: <span id="finalScore">0</span></p>
+        <p>Max Combo: <span id="finalCombo">0</span></p>
+        <p>Rank: <span id="finalRank">C</span></p>
+      </div>
+
+      <button id="replayBtn">Replay</button>
+    </div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
